@@ -1,0 +1,6 @@
+delim   hardblank   -----delim row-----     # below: figlet options start #
+                    px width    px height   height  baseline    width   old layout  direction   full layout
+-----delim row-----
+-----keymap-----
+-----delim row-----
+-----font-----

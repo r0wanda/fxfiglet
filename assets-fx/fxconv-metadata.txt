@@ -1,0 +1,3 @@
+font.png:
+  type: libimg-image
+  name: font
